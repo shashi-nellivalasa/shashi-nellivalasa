@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" role="img" aria-label="Shashi Nellivalasa — Full-Stack and Frontend Engineer">
+  <defs>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#030407" stroke-width="0.6" stroke-opacity="0.036"/>
+    </pattern>
+    <linearGradient id="accent-top-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1558c9"/>
+      <stop offset="50%" stop-color="#a3d900"/>
+      <stop offset="100%" stop-color="#d4ff24" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="84%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#1558c9" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip-light">
+      <rect width="880" height="272" rx="12"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      .dot-pulse { animation: pulse 2.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base canvas -->
+    <rect width="880" height="272" fill="#fbfcfd"/>
+    <rect width="880" height="272" fill="url(#grid-light)"/>
+    <rect width="880" height="272" fill="url(#glow-light)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="880" height="3" fill="url(#accent-top-light)"/>
+
+    <!-- Corner registration marks -->
+    <path d="M 14 26 L 14 14 L 26 14" fill="none" stroke="#c9d1d9" stroke-width="1"/>
+    <path d="M 854 14 L 866 14 L 866 26" fill="none" stroke="#c9d1d9" stroke-width="1"/>
+    <path d="M 14 246 L 14 258 L 26 258" fill="none" stroke="#c9d1d9" stroke-width="1"/>
+    <path d="M 854 258 L 866 258 L 866 246" fill="none" stroke="#c9d1d9" stroke-width="1"/>
+
+    <!-- Top telemetry row -->
+    <circle cx="42" cy="36" r="3.5" fill="#1558c9" class="dot-pulse"/>
+    <text x="54" y="40" class="mono" font-size="10.5" fill="#4b5563" letter-spacing="1.8">PROFILE // SHASHI-NELLIVALASA</text>
+    <text x="844" y="40" class="mono" font-size="10.5" fill="#6b7280" text-anchor="end" letter-spacing="1.3">HYDERABAD, IN  ·  EST. 2023</text>
+
+    <!-- Header hairline -->
+    <line x1="36" y1="54" x2="844" y2="54" stroke="#e5e7eb" stroke-width="1"/>
+
+    <!-- Left identity column -->
+    <text x="36" y="114" class="sans" font-size="40" font-weight="700" fill="#030407" letter-spacing="-1">Shashi Nellivalasa</text>
+    <rect x="36" y="129" width="52" height="3" rx="1.5" fill="#1558c9"/>
+
+    <text x="36" y="162" class="sans" font-size="17" font-weight="500" fill="#1f2937">Full-Stack &amp; Frontend Developer</text>
+    <text x="36" y="188" class="mono" font-size="12" fill="#4b5563">Angular · TypeScript · Node.js · MongoDB · Rust &amp; Tauri</text>
+
+    <!-- Minimal focus pills -->
+    <g transform="translate(36, 212)">
+      <rect x="0" y="0" width="124" height="26" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+      <circle cx="14" cy="13" r="2.5" fill="#1558c9"/>
+      <text x="24" y="17" class="mono" font-size="10.5" fill="#111827">eKYC &amp; Fintech</text>
+
+      <rect x="134" y="0" width="146" height="26" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+      <circle cx="148" cy="13" r="2.5" fill="#65a30d"/>
+      <text x="158" y="17" class="mono" font-size="10.5" fill="#111827">Developer Tooling</text>
+
+      <rect x="290" y="0" width="140" height="26" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+      <circle cx="304" cy="13" r="2.5" fill="#6b7280"/>
+      <text x="314" y="17" class="mono" font-size="10.5" fill="#111827">Desktop &amp; Mobile</text>
+    </g>
+
+    <!-- Right telemetry / terminal panel -->
+    <g transform="translate(508, 70)">
+      <rect x="0" y="0" width="336" height="174" rx="8" fill="#0b0f17" stroke="#0b0f17" stroke-width="1"/>
+      <line x1="0" y1="30" x2="336" y2="30" stroke="#1e2634" stroke-width="1"/>
+
+      <!-- Monochrome window controls -->
+      <circle cx="16" cy="15" r="3.5" fill="#374151"/>
+      <circle cx="29" cy="15" r="3.5" fill="#374151"/>
+      <circle cx="42" cy="15" r="3.5" fill="#374151"/>
+      <text x="320" y="19" class="mono" font-size="10" fill="#9ca3af" text-anchor="end">shashi@dev ~</text>
+
+      <!-- Terminal content -->
+      <text x="18" y="54" class="mono" font-size="11.5" fill="#d4ff24">$</text>
+      <text x="31" y="54" class="mono" font-size="11.5" fill="#f9fafb">whoami --summary</text>
+
+      <text x="18" y="77" class="mono" font-size="11" fill="#6b7280">role</text>
+      <text x="76" y="77" class="mono" font-size="11" fill="#e5e7eb">Frontend &amp; Full-Stack Dev</text>
+
+      <text x="18" y="97" class="mono" font-size="11" fill="#6b7280">now</text>
+      <text x="76" y="97" class="mono" font-size="11" fill="#e5e7eb">Innodigital Solutions</text>
+
+      <text x="18" y="117" class="mono" font-size="11" fill="#6b7280">ship</text>
+      <text x="76" y="117" class="mono" font-size="11" fill="#93c5fd">DevNexus · Nexus DM · NDM</text>
+
+      <text x="18" y="137" class="mono" font-size="11" fill="#6b7280">focus</text>
+      <text x="76" y="137" class="mono" font-size="11" fill="#e5e7eb">Scalable APIs &amp; Native UI</text>
+
+      <text x="18" y="159" class="mono" font-size="11" fill="#d4ff24">$</text>
+      <rect x="31" y="149" width="6.5" height="11.5" fill="#d4ff24">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="879" height="271" rx="12" fill="none" stroke="#d8dee4" stroke-width="1"/>
+</svg>

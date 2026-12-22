@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 104" width="880" height="104" role="img" aria-label="Engineering Highlights: 3+ Years, 100k+ Users, 80+ APIs, 60% Faster Queries">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="103" rx="10" fill="#0a0d12" stroke="#1f2735" stroke-width="1"/>
+
+  <!-- Vertical dividers -->
+  <line x1="220" y1="20" x2="220" y2="84" stroke="#1e2634" stroke-width="1"/>
+  <line x1="440" y1="20" x2="440" y2="84" stroke="#1e2634" stroke-width="1"/>
+  <line x1="660" y1="20" x2="660" y2="84" stroke="#1e2634" stroke-width="1"/>
+
+  <!-- Metric 1 -->
+  <text x="28" y="30" class="mono" font-size="10" fill="#6e7681" letter-spacing="1.2">01 / EXPERIENCE</text>
+  <text x="28" y="61" class="sans" font-size="25" font-weight="700" fill="#d4ff24" letter-spacing="-0.5">3+ Years</text>
+  <text x="28" y="81" class="sans" font-size="11.5" fill="#8b949e">Fintech, eKYC &amp; SaaS</text>
+
+  <!-- Metric 2 -->
+  <text x="248" y="30" class="mono" font-size="10" fill="#6e7681" letter-spacing="1.2">02 / SCALE</text>
+  <text x="248" y="61" class="sans" font-size="25" font-weight="700" fill="#f0f6fc" letter-spacing="-0.5">100k+ Users</text>
+  <text x="248" y="81" class="sans" font-size="11.5" fill="#8b949e">Production web platforms</text>
+
+  <!-- Metric 3 -->
+  <text x="468" y="30" class="mono" font-size="10" fill="#6e7681" letter-spacing="1.2">03 / BACKEND</text>
+  <text x="468" y="61" class="sans" font-size="25" font-weight="700" fill="#f0f6fc" letter-spacing="-0.5">80+ APIs</text>
+  <text x="468" y="81" class="sans" font-size="11.5" fill="#8b949e">REST, JWT &amp; WebSockets</text>
+
+  <!-- Metric 4 -->
+  <text x="688" y="30" class="mono" font-size="10" fill="#6e7681" letter-spacing="1.2">04 / OPTIMIZATION</text>
+  <text x="688" y="61" class="sans" font-size="25" font-weight="700" fill="#79c0ff" letter-spacing="-0.5">−60% Latency</text>
+  <text x="688" y="81" class="sans" font-size="11.5" fill="#8b949e">MongoDB query pipelines</text>
+</svg>
